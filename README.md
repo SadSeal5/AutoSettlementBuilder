@@ -1,5 +1,7 @@
 # AutoSettlementBuilder (Akıllı Fief İnşaatı)
 
+> **Not / Note:** Aktif geliştirme, çoklu kuyruk iyileştirmeleri, histerezis ve yeni modüller artık birleşik **[BannerlordSmartSuite](https://github.com/SadSeal5/BannerlordSmartSuite)** deposunda (v1.4.0) sürdürülmektedir. Bu tekil depo arşiv durumundadır.
+
 **AutoSettlementBuilder**, *Mount & Blade II: Bannerlord* için geliştirilmiş akıllı bir yerleşim yönetim modudur.
 
 Oyuncunun yönettiği kale ve şehirlerde, oyuncu elle bir inşaat emri vermediğinde (inşaat kuyruğu boşaldığında), yerleşimin anlık ihtiyaç ve kriz durumlarını (Sadakat, Yiyecek, Güvenlik, İnşaat Hızı, Surlar, Ekonomi vb.) analiz ederek en uygun binayı otomatik olarak inşaat sırasına koyar.
